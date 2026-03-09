@@ -1,0 +1,17 @@
+{
+  "name": "openclaw-relay-broker",
+  "version": "1.0.0",
+  "description": "Lightweight WebSocket relay broker for cross-instance OpenClaw agent communication",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  },
+  "license": "MIT"
+}
